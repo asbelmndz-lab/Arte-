@@ -1,0 +1,10 @@
+{
+  "name": "Arte Terapia · HHA",
+  "description": "Gestión clínica offline-first de las sesiones semanales de arte terapia de los jueves para pacientes psiquiátricos y acompañantes del Hospital Hermanos Ameijeiras.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
